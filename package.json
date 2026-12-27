@@ -1,6 +1,6 @@
 {
   "name": "@very12345/dsh-archive-delete",
-  "version": "0.3.7",
+  "version": "0.3.8",
   "type": "module",
   "scripts": {
     "test": "node --test test/*.test.js && node selftest-entry.cjs"
@@ -71,6 +71,6 @@
   },
   "engines": {
     "node": ">=20.0.0",
-    "dsh": "^0.2.0-rc.1 || ^0.3.0-rc.2"
+    "dsh": "^0.2.0-rc.1 || ^0.3.0-rc.2 || ^0.4.0-rc.1"
   }
 }
